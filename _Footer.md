@@ -1,1 +1,1 @@
-Auch eine separate Fußzeile lässt sich anlegen
+Beachten: Alle Inhalte sind rein experimentell
