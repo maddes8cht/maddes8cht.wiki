@@ -1,0 +1,1 @@
+Auch eine separate Fußzeile lässt sich anlegen
